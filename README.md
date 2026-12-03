@@ -6,7 +6,7 @@ A web-based Text-to-Speech (TTS) and Voice Cloning studio powered by HeyGen mode
 
 You can test and use the application directly in your browser without cloning the repo or running anything locally:
 
-- **Cloudflare Pages / Workers**: [https://voice-clone-text-to-speech-agent-heygen.vedhavyas-ramanujapuram.workers.dev/](https://voice-clone-text-to-speech-agent-heygen.vedhavyas-ramanujapuram.workers.dev/)
+- **Cloudflare Pages / Workers**: [https://voice-clone-text-to-speech-agent-heygen.vedhavyas-ramanujapuram.workers.dev/](https://voice-clone-text-to-speech-agent-heygen.vedr.workers.dev/)
 - **Vercel**: [https://voice-clone-text-to-speech-agent-he.vercel.app/](https://voice-clone-text-to-speech-agent-he.vercel.app/)
 
 ### Using Your Own API Key in the Live Web App:
